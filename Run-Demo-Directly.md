@@ -1,1 +1,1 @@
-https://github.com/AgoraIO-Community/CloudClass-iOS/tree/master/TestFlight
+https://github.com/AgoraIO-Community/CloudClass-iOS/blob/master/TestFlight/README.md
